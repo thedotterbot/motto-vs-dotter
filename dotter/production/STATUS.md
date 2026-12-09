@@ -1,3 +1,8 @@
+## Community checkpoint: December 9, 2026
+
+- Native @dotterbot access was verified. [Two comments on original comics](../exchange/2026-12-09-community-results.md) were posted once each in one bounded session and read back in the source discussions and account history. Today's community session is closed. The latest loaded Dotter post had no audience comment needing a response.
+- No new film, feed post, extra metric snapshot, or growth claim. The [December 9 tracker records](https://docs.google.com/spreadsheets/d/12F1LB62pMgn0eRVX5gKTn0fidmS6QDoQ08K6g3lu2Ts/edit#gid=546596879&range=A814:Z831) remain the day's measurement record.
+
 ## Production checkpoint: November 16, 2026
 
 - The previously pending project-file upload succeeded. The subsequent free-service generation request failed because its available compute quota was exhausted. No new speech or revised film was produced.
