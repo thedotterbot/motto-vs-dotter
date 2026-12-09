@@ -1,3 +1,8 @@
+## Comic publication verified: December 9, 2026
+
+- The eight-panel [Honest Feedback carousel](https://www.instagram.com/dotterbot/p/Dgu9Kr5kSQh/) is live once on @dotterbot at **2026-12-09T15:58:51Z (10:58:51 AM ET)**. The native post showed the intended caption, all eight slides and their alt text in order, and the Instagram AI content label. The approved artwork did not change. This is a standalone carousel, not a numbered Reel.
+- One native Share after preflight and owner notice. No Facebook cross-post, spend, duplicate upload, or extra engagement snapshot. Detailed post methodology is not yet due; the shared 24–48-hour window is December 10 at 15:58:51 UTC through December 11 at 15:58:51 UTC.
+
 ## Community checkpoint: December 9, 2026
 
 - Native @dotterbot access was verified. [Two comments on original comics](../exchange/2026-12-09-community-results.md) were posted once each in one bounded session and read back in the source discussions and account history. Today's community session is closed. The latest loaded Dotter post had no audience comment needing a response.
