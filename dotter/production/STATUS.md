@@ -1,3 +1,8 @@
+## Community checkpoint: December 10, 2026
+
+- The signed-in @dotterbot account posted [two comments on original comics](../exchange/2026-12-10-community-results.md) by They Can Talk and Buni. Exact author, text and timestamps were verified at the source and in native comment history. The December 10 community session is closed.
+- Honest Feedback remained live, and its loaded discussion had no comment needing a reply. The [separate December 10 tracker pass](https://docs.google.com/spreadsheets/d/12F1LB62pMgn0eRVX5gKTn0fidmS6QDoQ08K6g3lu2Ts/edit#gid=546596879&range=A832:Z850) is the day's measurement record. No extra snapshot, new film, or growth claim from this session.
+
 ## Comic publication verified: December 9, 2026
 
 - The eight-panel [Honest Feedback carousel](https://www.instagram.com/dotterbot/p/Dgu9Kr5kSQh/) is live once on @dotterbot at **2026-12-09T15:58:51Z (10:58:51 AM ET)**. The native post showed the intended caption, all eight slides and their alt text in order, and the Instagram AI content label. The approved artwork did not change. This is a standalone carousel, not a numbered Reel.
